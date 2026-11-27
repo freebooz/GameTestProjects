@@ -1,0 +1,27 @@
+# Unreal Engine 生成的构建产物、缓存与编辑器本机数据
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# 项目插件的临时目录。预编译插件可能依赖自身的 Binaries 目录。
+/Plugins/**/DerivedDataCache/
+/Plugins/**/Intermediate/
+/Plugins/**/Saved/
+
+# Unreal 生成的解决方案及 IDE 本机数据
+/FrostboltStudio.sln
+/FrostboltStudio.slnx
+/.vs/
+/.idea/**/workspace.xml
+/.idea/**/shelf/
+/.vscode/ipch/
+*.suo
+*.VC.db
+*.VC.opendb
+*.DotSettings.user
+
+# 系统文件管理器的缓存
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store

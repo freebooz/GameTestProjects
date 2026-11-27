@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Visual Effects",
+  "Description": "Straight frostbolt with a cast sigil, a frost wake, a shatter impact and a spreading ground freeze.",
+  "Plugins": [
+    {"Name": "PCG", "Enabled": true},
+    {
+      "Name": "Niagara",
+      "Enabled": true
+    },
+    {
+      "Name": "Monolith",
+      "Enabled": true,
+      "Optional": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    }
+  ]
+}
