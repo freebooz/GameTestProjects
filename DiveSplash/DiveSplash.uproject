@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "{AFD02683-4512-DCEB-2362-B482BEE1A295}",
+  "Category": "Visual Effects",
+  "Description": "A reusable Niagara dive splash with a looping water-entry study.",
+  "Plugins": [
+    { "Name": "Niagara", "Enabled": true }
+  ]
+}
