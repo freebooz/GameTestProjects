@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "{AFD02683-4512-DCEB-2362-B482BEE1A295}",
+  "Category": "Visual Effects",
+  "Description": "A real-time Niagara spell study.",
+  "Plugins": [
+    { "Name": "Niagara", "Enabled": true },
+    { "Name": "Monolith", "Enabled": true, "Optional": true, "TargetAllowList": ["Editor"] }
+  ]
+}
