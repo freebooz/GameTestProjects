@@ -1,4 +1,4 @@
-# 绿色魔法冲击波
+# 魔法冲击波
 
 用 Unreal Engine 5.9 Preview 2 打开 `MagicAttack.uproject`。在内容浏览器中打开 `/Game/EmeraldShockwave/Demo/L_EmeraldShockwave`，点击「播放」。固定相机会依次展示强辉光、清晰光丝和弱辉光三个版本，14 秒循环一次。预览片底部标有当前版本和特效帧号。[实机预览](Preview/EmeraldShockwave.mp4)
 
@@ -14,7 +14,15 @@
 
 三个版本使用作者开放用于作品合成的视觉素材。工程把逐帧图集投到地面、空中波壁和前景火星三层网格上。波壁的褶皱、裂纹的分叉和火星轨迹保留了原镜头的形状。相机绕行时会看到分层投影的深度。[The VFX Wizard 的原视频与素材使用说明](https://www.youtube.com/watch?v=J2k45CeJYsU)
 
-在 `/Game/EmeraldShockwave/Art` 中打开对应的 `MI_ES_*` 材质实例。`Tint` 调整色调，`Intensity` 调整整体亮度。`LayerGains` 的红、绿、蓝通道分别调整地面、波壁和火星的亮度。参考机位使用 16∶9 画幅和 52° 水平视场角。演示序列 `LS_EmeraldShockwave` 使用每个组件的「自定义图元数据」第 0 项指定显示帧，可在 Sequencer 中逐帧查看。普通施放按粒子年龄播放。
+在 `/Game/EmeraldShockwave/Art` 中打开对应的 `MI_ES_*` 材质实例。`Tint` 对着色结果的 RGB 通道分别作乘法调整，`Intensity` 调整整体亮度。`LayerGains` 的红、绿、蓝通道分别调整地面、波壁和火星的亮度。参考机位使用 16∶9 画幅和 52° 水平视场角。演示序列 `LS_EmeraldShockwave` 使用每个组件的「自定义图元数据」第 0 项指定显示帧，可在 Sequencer 中逐帧查看。普通施放按粒子年龄播放。
+
+## 红色火焰与实例调色
+
+打开 `/Game/EmeraldShockwave/Demo/L_RedFlameShockwave` 并点击「播放」，可以看到深红波壁、橙色裂纹和橙白色亮核。演示每 4 秒循环一次。独立施放使用 `/Game/EmeraldShockwave/NS_EmeraldShockwave_RedFlame`。对应的材质实例 `MI_ES_RedFlame` 继承自 `MI_ES_Radiance`，复用强辉光版本的 7 张图集。[红色火焰实机预览](Preview/RedFlameShockwave.mp4)
+
+四个 Niagara 系统都公开了 `User.ShockwaveColor`，类型为 `LinearColor`。选中关卡里的 Niagara 组件，在「用户参数」中即可改色。红色预设的线性 RGBA 为 `(1.0, 0.012, 0.002, 1.0)`，绿色原色为 `(0, 1, 0, 1)`。着色使用 RGB，高亮处保留亮核，暗处保留火焰和裂纹的轮廓。材质编辑器预览使用材质实例中的 `ShockwaveColor`，Niagara 播放时由组件的用户参数提供该值。
+
+在蓝图中调用 `Spawn System at Location` 时，可关闭 `Auto Activate`，将返回的组件接到 `Set Niagara Variable (LinearColor)`，变量名填写 `User.ShockwaveColor`，传入所需颜色后调用 `Activate`。播放中也可以对同一个组件调用调色节点。每个组件都有自己的颜色覆盖值。
 
 ## 画面对照
 
