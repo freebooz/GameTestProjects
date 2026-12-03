@@ -18,11 +18,19 @@
 
 ## 红色火焰与实例调色
 
-打开 `/Game/EmeraldShockwave/Demo/L_RedFlameShockwave` 并点击「播放」，可以看到深红波壁、橙色裂纹和橙白色亮核。演示每 4 秒循环一次。独立施放使用 `/Game/EmeraldShockwave/NS_EmeraldShockwave_RedFlame`。对应的材质实例 `MI_ES_RedFlame` 继承自 `MI_ES_Radiance`，复用强辉光版本的 7 张图集。[红色火焰实机预览](Preview/RedFlameShockwave.mp4)
+打开 `/Game/EmeraldShockwave/Demo/L_RedFlameShockwave` 并点击「播放」。爆心和最热的细丝有白色高光，周围是明黄色发光带，再经橙红过渡到翻卷的红色焰身。火势衰减时，白色高光先收缩，只剩裂纹和零星火星仍然发亮。演示每 4 秒循环一次。[红色火焰实机预览](Preview/RedFlameShockwave.mp4) · [爆发阶段截图](Preview/RedFlameShockwave.jpg)
 
-四个 Niagara 系统都公开了 `User.ShockwaveColor`，类型为 `LinearColor`。选中关卡里的 Niagara 组件，在「用户参数」中即可改色。红色预设的线性 RGBA 为 `(1.0, 0.012, 0.002, 1.0)`，绿色原色为 `(0, 1, 0, 1)`。着色使用 RGB，高亮处保留亮核，暗处保留火焰和裂纹的轮廓。材质编辑器预览使用材质实例中的 `ShockwaveColor`，Niagara 播放时由组件的用户参数提供该值。
+独立施放使用 `/Game/EmeraldShockwave/NS_EmeraldShockwave_RedFlame`。选中关卡中的 `RedFlame`，可在 Niagara 组件的「用户参数」里分别调整三层颜色。下表按画面从亮到暗排列，数值为线性 RGBA。
 
-在蓝图中调用 `Spawn System at Location` 时，可关闭 `Auto Activate`，将返回的组件接到 `Set Niagara Variable (LinearColor)`，变量名填写 `User.ShockwaveColor`，传入所需颜色后调用 `Activate`。播放中也可以对同一个组件调用调色节点。每个组件都有自己的颜色覆盖值。
+| 画面区域 | Niagara 参数 | 红色火焰默认值 |
+| --- | --- | --- |
+| 白色高光，位于爆心、最热的焰丝和火星中心 | `User.HighlightColor` | `(1, 1, 1, 1)` |
+| 明黄色光带、发亮的裂纹以及投向附近表面的火光 | `User.FirelightColor` | `(1, 0.88, 0.008, 1)` |
+| 红色焰身、翻卷外缘和余烬 | `User.ShockwaveColor` | `(1, 0.012, 0.002, 1)` |
+
+材质实例 `MI_ES_RedFlame` 继承自 `MI_ES_Radiance`，复用强辉光版本的 7 张图集。材质根据每帧的亮度和颜色细节，连续混合这三层颜色。红色系统还有一盏 Niagara 点光，使用逆平方衰减，随冲击波升亮、扩大并熄灭。三个绿色系统也公开了 `User.ShockwaveColor`，其原色为 `(0, 1, 0, 1)`。
+
+在蓝图中调用 `Spawn System at Location` 时，可关闭 `Auto Activate`，将返回的组件接到 `Set Niagara Variable (LinearColor)`，按上表填写变量名和颜色，再调用 `Activate`。播放中也可以对同一个组件单独改一层的颜色。材质编辑器预览使用材质实例中的同名参数，Niagara 播放时由组件提供对应值。
 
 ## 画面对照
 
