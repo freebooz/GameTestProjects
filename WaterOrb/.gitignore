@@ -1,0 +1,13 @@
+Saved/
+DerivedDataCache/
+Intermediate/
+__pycache__/
+Binaries/
+*.sln
+*.user
+
+# Archived comparison takes, excluded from the distributable project.
+/Preview/ArcComparison.mp4
+/Preview/ArcComparison.png
+/Preview/ArcDetail.mp4
+/Preview/BeforeTaper.mp4
