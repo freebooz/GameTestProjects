@@ -1,6 +1,6 @@
 # 魔法冲击波
 
-用 Unreal Engine 5.9 Preview 2 打开 `MagicAttack.uproject`。在内容浏览器中打开 `/Game/EmeraldShockwave/Demo/L_EmeraldShockwave`，点击「播放」。固定相机会依次展示强辉光、清晰光丝和弱辉光三个版本，14 秒循环一次。预览片底部标有当前版本和特效帧号。[实机预览](Preview/EmeraldShockwave.mp4)
+用 Unreal Engine 5.9 Preview 2 打开 `MagicAttack.uproject`。在内容浏览器中打开 `/Game/EmeraldShockwave/Demo/L_EmeraldShockwave`，点击「播放」。固定相机会依次展示强辉光、清晰光丝和弱辉光三个版本，14 秒循环一次。预览片底部标有当前版本和特效帧号。实机预览（本地视频 `Preview/EmeraldShockwave.mp4`）
 
 ## 在游戏中施放
 
@@ -18,7 +18,7 @@
 
 ## 红色火焰与实例调色
 
-打开 `/Game/EmeraldShockwave/Demo/L_RedFlameShockwave` 并点击「播放」。爆心和最热的细丝有白色高光，周围是明黄色发光带，再经橙红过渡到翻卷的红色焰身。火势衰减时，白色高光先收缩，只剩裂纹和零星火星仍然发亮。演示每 4 秒循环一次。[红色火焰实机预览](Preview/RedFlameShockwave.mp4) · [爆发阶段截图](Preview/RedFlameShockwave.jpg)
+打开 `/Game/EmeraldShockwave/Demo/L_RedFlameShockwave` 并点击「播放」。爆心和最热的细丝有白色高光，周围是明黄色发光带，再经橙红过渡到翻卷的红色焰身。火势衰减时，白色高光先收缩，只剩裂纹和零星火星仍然发亮。演示每 4 秒循环一次。红色火焰实机预览（本地视频 `Preview/RedFlameShockwave.mp4`） · [爆发阶段截图](Preview/RedFlameShockwave.jpg)
 
 独立施放使用 `/Game/EmeraldShockwave/NS_EmeraldShockwave_RedFlame`。选中关卡中的 `RedFlame`，可在 Niagara 组件的「用户参数」里分别调整三层颜色。下表按画面从亮到暗排列，数值为线性 RGBA。
 
