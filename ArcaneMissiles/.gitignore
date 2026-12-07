@@ -1,0 +1,11 @@
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+
+__pycache__/
+*.pyc
+
+# Locally built dual-variant archive exceeds the repository file limit.
+/Preview/Dragon/ArcaneMissiles_Both_UE59.zip

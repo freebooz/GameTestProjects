@@ -1,0 +1,171 @@
+{
+  "marks": [
+    [
+      0.3149,
+      "begin"
+    ],
+    [
+      0.4628,
+      "Charge"
+    ],
+    [
+      1.5032,
+      "Flight"
+    ],
+    [
+      2.6627,
+      "Hit"
+    ],
+    [
+      3.9133,
+      "Fade"
+    ],
+    [
+      5.4919,
+      "Detail"
+    ],
+    [
+      9.5005,
+      "Angle"
+    ],
+    [
+      12.6725,
+      "Replay"
+    ],
+    [
+      14.3416,
+      "Lite"
+    ],
+    [
+      15.4027,
+      "LiteHit"
+    ],
+    [
+      17.1018,
+      "natural expiry"
+    ],
+    [
+      17.1018,
+      "Idle"
+    ],
+    [
+      18.5552,
+      "ChannelClosed"
+    ],
+    [
+      19.5677,
+      "AfterChannel"
+    ],
+    [
+      21.0502,
+      "Redirect"
+    ],
+    [
+      21.3407,
+      "Cancelled"
+    ],
+    [
+      22.3755,
+      "lost target released"
+    ],
+    [
+      23.8675,
+      "Concurrent"
+    ],
+    [
+      24.4271,
+      "HardStop"
+    ],
+    [
+      26.0419,
+      "Bright"
+    ],
+    [
+      28.1912,
+      "8 restarts OK"
+    ],
+    [
+      29.5526,
+      "Restart"
+    ],
+    [
+      30.1417,
+      "Cleanup"
+    ],
+    [
+      30.4711,
+      "PASS"
+    ]
+  ],
+  "triggers": [
+    {
+      "event": "create",
+      "ms": 0.6053
+    },
+    {
+      "event": "reuse",
+      "ms": 0.8899
+    },
+    {
+      "event": "reuse",
+      "ms": 0.7793
+    },
+    {
+      "event": "reuse",
+      "ms": 0.8431
+    },
+    {
+      "event": "reuse",
+      "ms": 0.8342
+    },
+    {
+      "event": "create",
+      "ms": 0.6787
+    },
+    {
+      "event": "create",
+      "ms": 0.6507
+    },
+    {
+      "event": "reuse",
+      "ms": 0.9947
+    },
+    {
+      "event": "reuse",
+      "ms": 0.8344
+    },
+    {
+      "event": "reuse",
+      "ms": 0.5764
+    },
+    {
+      "event": "reuse",
+      "ms": 0.7873
+    },
+    {
+      "event": "reuse",
+      "ms": 0.5996
+    },
+    {
+      "event": "reuse",
+      "ms": 0.7972
+    },
+    {
+      "event": "reuse",
+      "ms": 0.5522
+    },
+    {
+      "event": "reuse",
+      "ms": 0.7634
+    },
+    {
+      "event": "reuse",
+      "ms": 0.565
+    },
+    {
+      "event": "reuse",
+      "ms": 0.7569
+    }
+  ],
+  "limit": 3
+}

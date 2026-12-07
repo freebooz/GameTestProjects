@@ -1,0 +1,15 @@
+{
+  "Flight": 43920,
+  "Lite": 33703,
+  "Redirect": 41634,
+  "ChannelClosed": 41275,
+  "Concurrent": 55599,
+  "Bright": 39973,
+  "Restart": 38995,
+  "Fade": 0,
+  "Idle": 0,
+  "AfterChannel": 0,
+  "Cancelled": 0,
+  "HardStop": 0,
+  "Cleanup": 0
+}
