@@ -1,6 +1,8 @@
 # 奥术飞弹 · 星鳞游龙
 
-[游龙实机演示](Preview/Dragon/AstralDrakes.mp4) · [双版本同屏对比](Preview/Dragon/Crystal_and_Dragon.mp4) · [六龙全景](Preview/Dragon/Flight.png) · [龙首细节](Preview/Dragon/Detail.png) · [斜后视角](Preview/Dragon/Approach.png)
+视频、发布包及制作脚本存放在本地。使用 Unreal Editor 打开工程，按下方关卡说明查看实时效果。
+
+游龙实机演示（本地视频 `Preview/Dragon/AstralDrakes.mp4`） · 双版本同屏对比（本地视频 `Preview/Dragon/Crystal_and_Dragon.mp4`） · [六龙全景](Preview/Dragon/Flight.png) · [龙首细节](Preview/Dragon/Detail.png) · [斜后视角](Preview/Dragon/Approach.png)
 
 ## 打开关卡
 

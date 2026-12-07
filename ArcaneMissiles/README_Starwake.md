@@ -1,5 +1,7 @@
 # 星澜游龙 · Starwake
 
+视频、发布包及制作脚本存放在本地。使用 Unreal Editor 打开工程，按下方关卡说明查看实时效果。
+
 ## 运行与查看
 
 双击工程根目录的 `Run_Starwake.cmd`，可直接观看 1280 × 720 窗口演示。运行 `Run_Starwake.cmd editor` 可打开编辑器，在关卡中按 Alt + P 播放。换电脑时先将环境变量 `UE_EDITOR` 指向 UE 5.9 Preview 2 的 UnrealEditor.exe。首次加载需要等待着色器编译。
