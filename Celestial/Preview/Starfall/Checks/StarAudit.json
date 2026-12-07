@@ -1,0 +1,33 @@
+{
+  "Starfall": {
+    "emitters": 15,
+    "particles": 199,
+    "errors": 0,
+    "warnings": 0
+  },
+  "Starfall_Lite": {
+    "emitters": 11,
+    "particles": 51,
+    "errors": 0,
+    "warnings": 0
+  },
+  "BP_Starfall": "UpToDate",
+  "BP_StarfallLoop": "UpToDate",
+  "modules": [
+    "/Game/Celestial/Modules/NM_Starfall_Boundary",
+    "/Game/Celestial/Modules/NM_Starfall_Brow_812d9ba9de",
+    "/Game/Celestial/Modules/NM_Starfall_Core_8fe99c405c",
+    "/Game/Celestial/Modules/NM_Starfall_Dial",
+    "/Game/Celestial/Modules/NM_Starfall_Ejecta_ce14b9d8ca",
+    "/Game/Celestial/Modules/NM_Starfall_Filaments_f4de4d4f24",
+    "/Game/Celestial/Modules/NM_Starfall_Flash_8ae442ff00",
+    "/Game/Celestial/Modules/NM_Starfall_Flight_2222469003",
+    "/Game/Celestial/Modules/NM_Starfall_Gather_2a17026e46",
+    "/Game/Celestial/Modules/NM_Starfall_Gem_c3c556bc6e",
+    "/Game/Celestial/Modules/NM_Starfall_Glimmer_651daec3e1",
+    "/Game/Celestial/Modules/NM_Starfall_Latch",
+    "/Game/Celestial/Modules/NM_Starfall_Sunburst_1c59e7c0f9",
+    "/Game/Celestial/Modules/NM_Starfall_Underglow",
+    "/Game/Celestial/Modules/NM_Starfall_Vapour"
+  ]
+}

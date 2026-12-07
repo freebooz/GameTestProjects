@@ -1,0 +1,7 @@
+Saved/
+DerivedDataCache/
+Intermediate/
+__pycache__/
+Binaries/
+*.sln
+*.user

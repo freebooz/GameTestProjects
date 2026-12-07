@@ -1,0 +1,168 @@
+{
+  "system": {
+    "WaterMage": {
+      "emitters": 41,
+      "errors": 0,
+      "warnings": 0
+    },
+    "WaterMage_Lite": {
+      "emitters": 32,
+      "errors": 0,
+      "warnings": 0
+    },
+    "Duel": {
+      "emitters": 2,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "runtime": {
+    "cycle": [
+      "CHECK PASS demo skill muted 0.000s",
+      "CHECK PASS spawn active 0.000s",
+      "INSTANCE Cycle 0 start_ms=1.3227 asset=NS_WaterMage",
+      "CHECK PASS invalid range leaves active cast intact 0.000s",
+      "STOP 0.1137ms",
+      "CHECK PASS cancel drained 1.000s",
+      "CHECK PASS reuse lite 1.500s",
+      "CHECK PASS live tuning 1.500s",
+      "CHECK PASS replace active cast 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "CHECK PASS same slot 2.375s",
+      "TEN_RESTART 1.0395ms",
+      "CHECK PASS lost target 3.583s",
+      "CHECK PASS short one shot 3.583s",
+      "CHECK PASS automatic end 5.250s",
+      "CHECK PASS seek before loop 5.250s",
+      "CHECK PASS repeat phase 6.417s",
+      "CHECK PASS owner released 7.208s",
+      "RESULT failures=0"
+    ],
+    "Active": 10.125,
+    "Stopped": 0.0,
+    "Reused": 6.417,
+    "Retriggered": 10.736,
+    "LostTarget": 0.0,
+    "Released": 0.005
+  },
+  "fixed": {
+    "BrightConfluence": 2.807,
+    "BrightCrown": 11.207,
+    "PatternConfluence": 9.686,
+    "PatternCrown": 15.366,
+    "LiteConfluence": 9.91,
+    "LiteCrown": 16.347,
+    "FullThreeConfluence": 11.267,
+    "FullThreeCrown": 16.648
+  },
+  "live": {
+    "Full": [
+      {
+        "name": "Bolts",
+        "seconds": 2.698,
+        "wall": 4.533,
+        "cyan_pct": 1.422
+      },
+      {
+        "name": "Surge",
+        "seconds": 5.421,
+        "wall": 7.615,
+        "cyan_pct": 9.693
+      },
+      {
+        "name": "Confluence",
+        "seconds": 8.906,
+        "wall": 11.1,
+        "cyan_pct": 10.042
+      },
+      {
+        "name": "Crown",
+        "seconds": 10.322,
+        "wall": 12.516,
+        "cyan_pct": 16.451
+      },
+      {
+        "name": "Tail",
+        "seconds": 13.938,
+        "wall": 16.133,
+        "cyan_pct": 0.007
+      },
+      {
+        "name": "OtherBank",
+        "seconds": 23.891,
+        "wall": 26.166,
+        "cyan_pct": 15.094
+      },
+      {
+        "name": "Reverse",
+        "seconds": 25.321,
+        "wall": 27.596,
+        "cyan_pct": 25.507
+      },
+      {
+        "name": "Clear",
+        "seconds": 29.108,
+        "wall": 31.383,
+        "cyan_pct": 0.005
+      }
+    ],
+    "BrightTuned": [
+      {
+        "name": "Bolts",
+        "seconds": 2.691,
+        "wall": 3.392,
+        "cyan_pct": 0.231
+      },
+      {
+        "name": "Surge",
+        "seconds": 5.423,
+        "wall": 6.464,
+        "cyan_pct": 0.72
+      },
+      {
+        "name": "Confluence",
+        "seconds": 8.898,
+        "wall": 9.939,
+        "cyan_pct": 1.769
+      },
+      {
+        "name": "Crown",
+        "seconds": 10.326,
+        "wall": 11.367,
+        "cyan_pct": 11.295
+      },
+      {
+        "name": "Tail",
+        "seconds": 13.935,
+        "wall": 14.976,
+        "cyan_pct": 0.01
+      },
+      {
+        "name": "OtherBank",
+        "seconds": 24.024,
+        "wall": 25.577,
+        "cyan_pct": 2.33
+      },
+      {
+        "name": "Reverse",
+        "seconds": 25.322,
+        "wall": 26.872,
+        "cyan_pct": 15.595
+      },
+      {
+        "name": "Clear",
+        "seconds": 29.119,
+        "wall": 30.668,
+        "cyan_pct": 0.007
+      }
+    ]
+  }
+}

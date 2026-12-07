@@ -1,0 +1,36 @@
+{
+  "capture": 1800,
+  "skip": 300,
+  "measured": 1500,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "gpu": "RTX 4060",
+  "map": "L_KingFrostbolt",
+  "average_fps": 192.92,
+  "FrameTime": {
+    "avg_ms": 5.183,
+    "p50_ms": 5.166,
+    "p95_ms": 5.553,
+    "p99_ms": 5.742
+  },
+  "GPUTime": {
+    "avg_ms": 4.919,
+    "p50_ms": 4.867,
+    "p95_ms": 5.176,
+    "p99_ms": 5.248
+  },
+  "GameThreadTime": {
+    "avg_ms": 1.066,
+    "p50_ms": 1.038,
+    "p95_ms": 1.24,
+    "p99_ms": 1.409
+  },
+  "RenderThreadTime": {
+    "avg_ms": 5.174,
+    "p50_ms": 5.164,
+    "p95_ms": 5.533,
+    "p99_ms": 5.711
+  }
+}

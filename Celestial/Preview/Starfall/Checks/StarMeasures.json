@@ -1,0 +1,174 @@
+{
+  "Empty": {
+    "frames": 768,
+    "FrameTime": [
+      1.8293,
+      4.4516
+    ],
+    "GameThreadTime": [
+      1.157,
+      1.8485
+    ],
+    "RenderThreadTime": [
+      1.793,
+      4.5418
+    ],
+    "GPUTime": [
+      2.8763,
+      3.843
+    ],
+    "GPU/Translucency": [
+      0.0408,
+      0.0535
+    ],
+    "RHI/DrawCalls": [
+      26.0,
+      26.0
+    ],
+    "RHI/PrimitivesDrawn": [
+      28.0,
+      28.0
+    ],
+    "Exclusive/RenderThread/Niagara": [
+      0.0086,
+      0.0163
+    ],
+    "PhysicalUsedMB": [
+      3284.7734,
+      3489.8242
+    ],
+    "GPUMem/LocalUsedMB": [
+      427.3984,
+      429.5234
+    ]
+  },
+  "Single": {
+    "frames": 768,
+    "FrameTime": [
+      3.0122,
+      4.2819
+    ],
+    "GameThreadTime": [
+      1.5143,
+      2.1951
+    ],
+    "RenderThreadTime": [
+      3.0187,
+      4.1678
+    ],
+    "GPUTime": [
+      2.6426,
+      3.4735
+    ],
+    "GPU/Translucency": [
+      0.1017,
+      0.2818
+    ],
+    "RHI/DrawCalls": [
+      42.0,
+      42.0
+    ],
+    "RHI/PrimitivesDrawn": [
+      318.0,
+      318.0
+    ],
+    "Exclusive/RenderThread/Niagara": [
+      0.0099,
+      0.02
+    ],
+    "PhysicalUsedMB": [
+      2439.9375,
+      2468.7773
+    ],
+    "GPUMem/LocalUsedMB": [
+      413.8984,
+      415.8984
+    ]
+  },
+  "Four": {
+    "frames": 768,
+    "FrameTime": [
+      3.2814,
+      4.9631
+    ],
+    "GameThreadTime": [
+      1.8446,
+      3.0022
+    ],
+    "RenderThreadTime": [
+      3.2826,
+      4.8668
+    ],
+    "GPUTime": [
+      2.7626,
+      3.6102
+    ],
+    "GPU/Translucency": [
+      0.2009,
+      0.4974
+    ],
+    "RHI/DrawCalls": [
+      90.0,
+      90.0
+    ],
+    "RHI/PrimitivesDrawn": [
+      1188.0,
+      1188.0
+    ],
+    "Exclusive/RenderThread/Niagara": [
+      0.0117,
+      0.0245
+    ],
+    "PhysicalUsedMB": [
+      2464.3144,
+      2491.582
+    ],
+    "GPUMem/LocalUsedMB": [
+      413.8984,
+      415.2734
+    ]
+  },
+  "Lite": {
+    "frames": 768,
+    "FrameTime": [
+      4.0044,
+      5.4511
+    ],
+    "GameThreadTime": [
+      1.5385,
+      2.3195
+    ],
+    "RenderThreadTime": [
+      4.0146,
+      5.4912
+    ],
+    "GPUTime": [
+      3.5095,
+      4.6194
+    ],
+    "GPU/Translucency": [
+      0.1301,
+      0.1718
+    ],
+    "RHI/DrawCalls": [
+      74.0,
+      74.0
+    ],
+    "RHI/PrimitivesDrawn": [
+      332.0,
+      332.0
+    ],
+    "Exclusive/RenderThread/Niagara": [
+      0.0102,
+      0.0167
+    ],
+    "PhysicalUsedMB": [
+      2458.0371,
+      2488.9258
+    ],
+    "GPUMem/LocalUsedMB": [
+      414.9609,
+      414.9609
+    ]
+  }
+}

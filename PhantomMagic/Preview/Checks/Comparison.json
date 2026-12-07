@@ -1,0 +1,56 @@
+{
+  "Lumen": {
+    "Primal": {
+      "white": 0.001,
+      "bright": 48.602,
+      "saturated": 58.821
+    },
+    "Umbral": {
+      "white": 0.006,
+      "bright": 41.67,
+      "saturated": 52.834
+    },
+    "Sanctum": {
+      "white": 0.16,
+      "bright": 33.02,
+      "saturated": 18.862
+    },
+    "Tempest": {
+      "white": 1.102,
+      "bright": 31.639,
+      "saturated": 52.267
+    },
+    "Ash": {
+      "white": 0.004,
+      "bright": 40.665,
+      "saturated": 43.806
+    }
+  },
+  "Play": {
+    "Primal": {
+      "white": 0.001,
+      "bright": 46.95,
+      "saturated": 57.251
+    },
+    "Umbral": {
+      "white": 0.007,
+      "bright": 41.275,
+      "saturated": 52.522
+    },
+    "Sanctum": {
+      "white": 0.163,
+      "bright": 31.827,
+      "saturated": 18.245
+    },
+    "Tempest": {
+      "white": 0.662,
+      "bright": 23.276,
+      "saturated": 39.552
+    },
+    "Ash": {
+      "white": 0.003,
+      "bright": 37.881,
+      "saturated": 41.326
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "started": true,
+  "parameter": true,
+  "live_update": true,
+  "reset_same_component": true,
+  "three_active": true,
+  "fourth_rejected": true,
+  "fade_override": true,
+  "cancelled": true,
+  "natural_end": true,
+  "pool_match": true,
+  "fresh_fade": true,
+  "reactivated": true,
+  "no_owned_handles": true,
+  "cpu_call_ms": [
+    1.6228,
+    0.3283,
+    1.5788,
+    1.2744,
+    0.8258
+  ]
+}

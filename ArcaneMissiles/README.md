@@ -1,12 +1,14 @@
 # 奥术飞弹 · 月夜林地版
 
+视频、发布包及制作脚本存放在本地。使用 Unreal Editor 打开工程，按下方关卡说明查看实时效果。
+
 新版按第二张参考图调整了侧面构图。紫白晶箭由掌前星环发出，锥形亮边围出深紫晶芯，后半段逐渐透明。蓝紫光丝与四芒星沿四条弧线散开，在木靶处汇合。夜林内加入蕨叶、苔石和近地反光，方便观察飞弹照亮路面的时机。
 
-[新旧动态对比，左侧星辉版、右侧月夜林地版，按镜头类型对齐](Preview/BeforeAfter.mp4)
+新旧动态对比，左侧星辉版、右侧月夜林地版，按镜头类型对齐（本地视频 `Preview/BeforeAfter.mp4`）
 
 用本机 Unreal Engine 5.9 Preview 2 打开 `ArcaneMissiles.uproject`，首次着色器编译完成后点击「播放」。默认关卡为 `/Game/ArcaneMissiles/Demo/L_MoonGlade`。演示会自动循环，三个固定机位各重放一次同一套技能。角色与木靶沿用工作区已有的演示模型，场景和法术独立保存在此工程。
 
-[播放 1080p 60 fps 实机预览](Preview/ArcaneMissiles.mp4) · [近景原帧](Preview/ArcaneMissiles.png) · [全景原帧](Preview/FullChannel.png)
+播放 1080p 60 fps 实机预览（本地视频 `Preview/ArcaneMissiles.mp4`） · [近景原帧](Preview/ArcaneMissiles.png) · [全景原帧](Preview/FullChannel.png)
 
 | 预览时间 | 镜头 | 观察重点 |
 | --- | --- | --- |

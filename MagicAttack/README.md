@@ -1,6 +1,8 @@
 # 法术庭院 · Niagara
 
-用 Unreal Engine 5.9 Preview 2 打开 `MagicAttack.uproject`，在默认关卡 `/Game/Spellbook/Demo/L_SpellbookCourt` 点击「播放」。法师会对三座木靶按下表顺序循环施放七招，每 3.25 秒出一招。点击游戏画面后，键盘主键区的 **1–7** 可以从下次施法起重复指定的一招，**0** 恢复轮播。[七招实机录像，含章节](Preview/SpellbookReview.mp4) · [七招关键帧](Preview/SpellbookReview.jpg)
+视频、发布包及制作脚本存放在本地。使用 Unreal Editor 打开工程，按下方关卡说明查看实时效果。
+
+用 Unreal Engine 5.9 Preview 2 打开 `MagicAttack.uproject`，在默认关卡 `/Game/Spellbook/Demo/L_SpellbookCourt` 点击「播放」。法师会对三座木靶按下表顺序循环施放七招，每 3.25 秒出一招。点击游戏画面后，键盘主键区的 **1–7** 可以从下次施法起重复指定的一招，**0** 恢复轮播。七招实机录像，含章节（本地视频 `Preview/SpellbookReview.mp4`） · [七招关键帧](Preview/SpellbookReview.jpg)
 
 | 按键 | 法术 | 画面审验要点 |
 | --- | --- | --- |
@@ -22,7 +24,7 @@
 
 ### 地面冲击波
 
-六招共有 13 个落点。每次命中时，Niagara 的 `SurfacePulse` 从该落点沿石面向四周扩散。半径只随时间变化，波前起步快，随后放缓。最亮处在波前，内侧的颜色和透明度沿半径逐渐衰减。波纹越过石板时，明暗随石纹和接缝变化。陨石的熔痕固定在撞击中心，波纹散去后仍会短暂发亮。三重火球、连锁闪电和陨石雨各自按命中时刻触发每一道波。[六招同机位半速对照](Preview/GroundWaveReview.mp4) · [雷、火、冰同帧细节](Preview/GroundWaveComparison.jpg)
+六招共有 13 个落点。每次命中时，Niagara 的 `SurfacePulse` 从该落点沿石面向四周扩散。半径只随时间变化，波前起步快，随后放缓。最亮处在波前，内侧的颜色和透明度沿半径逐渐衰减。波纹越过石板时，明暗随石纹和接缝变化。陨石的熔痕固定在撞击中心，波纹散去后仍会短暂发亮。三重火球、连锁闪电和陨石雨各自按命中时刻触发每一道波。六招同机位半速对照（本地视频 `Preview/GroundWaveReview.mp4`） · [雷、火、冰同帧细节](Preview/GroundWaveComparison.jpg)
 
 修改 `M_PrismWave` 的 `EmissionGain` 可调波前亮度，`WakeToCrestWidth` 可调内侧渐变的宽度。`T_GroundWaveSpectrum` 的前三行依次用于雷电、火焰、冰霜，第四行用于术士法阵。冲击波默认使用庭院石板的颜色与粗糙度贴图，按世界 XY 每 410 厘米重复。移至其他平地时，可在材质实例中替换 `GroundAlbedoRoughness`、匹配 `GroundTileCm`，并用 `GroundResponse` 调整地纹对亮度的影响。
 
@@ -44,7 +46,7 @@
 
 ## 普通火球
 
-打开 `/Game/Emberbolt/Demo/L_EmberboltCourt` 并点击「播放」，法师会沿石铺庭院向木靶循环施放普通火球。[普通火球实机录像](Preview/Emberbolt.mp4) · [同机位优化前后对比，含 1/3 速命中回放](Preview/Emberbolt_Impact_Comparison.mp4)
+打开 `/Game/Emberbolt/Demo/L_EmberboltCourt` 并点击「播放」，法师会沿石铺庭院向木靶循环施放普通火球。普通火球实机录像（本地视频 `Preview/Emberbolt.mp4`） · 同机位优化前后对比，含 1/3 速命中回放（本地视频 `Preview/Emberbolt_Impact_Comparison.mp4`）
 
 参考视频在 00:19–00:24 展示了火球和火焰、火星、烟雾、照明的分层。00:25 开始展示场景搭建。本工程复现前一镜头的火球。火焰和烟雾使用本工程生成的 64 帧与 16 帧循环纹理。[参考视频](https://www.youtube.com/watch?v=peHi4w1SKEA&t=19s)
 

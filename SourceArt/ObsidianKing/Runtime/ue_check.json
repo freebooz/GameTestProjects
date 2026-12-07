@@ -1,0 +1,97 @@
+{
+  "engine": "5.9.0-0+UE5",
+  "mesh": "/Game/Characters/ObsidianKing/SK_ObsidianKing.SK_ObsidianKing",
+  "levels": [
+    {
+      "lod": 0,
+      "vertices": 44402,
+      "sections": 1
+    },
+    {
+      "lod": 1,
+      "vertices": 17146,
+      "sections": 1
+    },
+    {
+      "lod": 2,
+      "vertices": 9450,
+      "sections": 1
+    },
+    {
+      "lod": 3,
+      "vertices": 5160,
+      "sections": 1
+    }
+  ],
+  "markers": {
+    "A_King_Attack": [
+      "CastRelease"
+    ],
+    "A_King_Showcase": [
+      "CastRelease"
+    ]
+  },
+  "durations": {
+    "A_King_Idle": 4.0,
+    "A_King_Attack": 2.5999999046325684,
+    "A_King_Showcase": 4.800000190734863
+  },
+  "hand_cm": [
+    [
+      40.8,
+      19.38,
+      115.545
+    ],
+    [
+      31.56,
+      28.959,
+      161.726
+    ],
+    [
+      14.858,
+      42.921,
+      124.35
+    ],
+    [
+      13.015,
+      45.144,
+      121.235
+    ],
+    [
+      40.8,
+      19.38,
+      115.545
+    ]
+  ],
+  "release_at_1_49_s": [
+    14.425,
+    42.974,
+    123.409
+  ],
+  "actors": [
+    "Range floor",
+    "Training dummy",
+    "Range camera",
+    "Range player start",
+    "Frostbolt demonstration",
+    "Range cool key",
+    "Range soft fill",
+    "Range foreground softbox",
+    "Range distance haze",
+    "Obsidian King"
+  ],
+  "demo": {
+    "mesh": "SK_ObsidianKing",
+    "clip": "A_King_Showcase",
+    "loop": true,
+    "rate_optimization": true,
+    "tick": "<VisibilityBasedAnimTickOption.ONLY_TICK_POSE_WHEN_RENDERED: 4>"
+  },
+  "standalone": {
+    "mesh": "SK_ObsidianKing",
+    "clip": "A_King_Idle",
+    "loop": true,
+    "rate_optimization": true,
+    "tick": "<VisibilityBasedAnimTickOption.ONLY_TICK_POSE_WHEN_RENDERED: 4>"
+  }
+}
