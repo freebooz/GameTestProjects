@@ -1,0 +1,55 @@
+{
+  "preview": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720"
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "first": 14,
+      "last": 198,
+      "peak": 6471,
+      "stalled": [],
+      "residual": 0,
+      "target_pixels_by_wave": [
+        261,
+        299,
+        317,
+        296,
+        302
+      ]
+    },
+    {
+      "shot": 2,
+      "first": 13,
+      "last": 181,
+      "peak": 8932,
+      "stalled": [],
+      "residual": 0
+    },
+    {
+      "shot": 3,
+      "first": 13,
+      "last": 198,
+      "peak": 5987,
+      "stalled": [],
+      "residual": 0
+    }
+  ],
+  "emitters": [
+    "CutCrystals",
+    "VioletHalos",
+    "WovenTrails",
+    "StarDust",
+    "Channel",
+    "Gather",
+    "ContactBloom",
+    "Splinters",
+    "SpellLight"
+  ],
+  "errors": 0,
+  "warnings": 0
+}

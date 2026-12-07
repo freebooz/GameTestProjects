@@ -1,0 +1,57 @@
+{
+  "preview": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720"
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "first": 13,
+      "last": 216,
+      "peak": 14009,
+      "stalled": [],
+      "residual": 0,
+      "target_pixels_by_wave": [
+        348,
+        432,
+        356,
+        434,
+        414
+      ]
+    },
+    {
+      "shot": 2,
+      "first": 12,
+      "last": 208,
+      "peak": 24430,
+      "stalled": [],
+      "residual": 0
+    },
+    {
+      "shot": 3,
+      "first": 13,
+      "last": 217,
+      "peak": 13683,
+      "stalled": [],
+      "residual": 0
+    }
+  ],
+  "emitters": [
+    "CrownedHeads",
+    "Aether",
+    "ScaleMantles",
+    "RuneEchoes",
+    "StarDust",
+    "Channel",
+    "Gather",
+    "ContactBloom",
+    "Splinters",
+    "SpellLight",
+    "Aftercurrent"
+  ],
+  "errors": 0,
+  "warnings": 0
+}

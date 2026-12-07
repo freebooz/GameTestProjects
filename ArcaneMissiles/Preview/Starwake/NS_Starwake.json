@@ -1,0 +1,230 @@
+{
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "info": [],
+  "emitter_stats": [
+    {
+      "emitter": "CrownedHeads",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 373,
+          "register_count": 40,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 386,
+          "register_count": 51,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "Aether",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 348,
+          "register_count": 37,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 358,
+          "register_count": 45,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "ScaleMantles",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 347,
+          "register_count": 35,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 354,
+          "register_count": 41,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "Aftercurrent",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 304,
+          "register_count": 34,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 311,
+          "register_count": 40,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "RuneEchoes",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 315,
+          "register_count": 40,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 325,
+          "register_count": 48,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "StarDust",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 318,
+          "register_count": 42,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 328,
+          "register_count": 50,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "Channel",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 100,
+          "register_count": 15,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 110,
+          "register_count": 23,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "Gather",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 113,
+          "register_count": 14,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 123,
+          "register_count": 22,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "ContactBloom",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 129,
+          "register_count": 14,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 139,
+          "register_count": 22,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "Splinters",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 156,
+          "register_count": 18,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 166,
+          "register_count": 26,
+          "compile_status": "UpToDate"
+        }
+      ]
+    },
+    {
+      "emitter": "SpellLight",
+      "sim_target": "CPU",
+      "scripts": [
+        {
+          "script": "Particle Spawn Script Interpolated",
+          "valid": true,
+          "op_count": 278,
+          "register_count": 28,
+          "compile_status": "UpToDate"
+        },
+        {
+          "script": "Particle Update Script",
+          "valid": true,
+          "op_count": 286,
+          "register_count": 30,
+          "compile_status": "UpToDate"
+        }
+      ]
+    }
+  ],
+  "has_issues": false
+}
