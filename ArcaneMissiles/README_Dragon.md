@@ -10,8 +10,8 @@
 
 | 版本 | 演示关卡 | Niagara 系统 |
 | --- | --- | --- |
-| 星鳞游龙 | /Game/ArcaneMissiles/Dragon/Demo/L_AstralDrakes | /Game/ArcaneMissiles/Dragon/NS_AstralDrakes |
-| 月夜晶箭 | /Game/ArcaneMissiles/Demo/L_MoonGlade | /Game/ArcaneMissiles/NS_ArcaneMissiles |
+| 星鳞游龙 | /Game/ArcaneMissiles/Dragon/Demo/L_AstralDrakes | /Game/ArcaneMissiles/Dragon/Systems/NS_AstralDrakes |
+| 月夜晶箭 | /Game/ArcaneMissiles/Demo/L_MoonGlade | /Game/ArcaneMissiles/Systems/NS_ArcaneMissiles |
 
 原工作区的默认关卡仍为月夜晶箭。双版本压缩包单独将启动关卡设为星鳞游龙。两个关卡共用原有法师、木靶与森林环境。特效系统可分别迁移。原晶箭的使用说明在 [README.md](README.md)。
 

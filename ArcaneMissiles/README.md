@@ -26,7 +26,7 @@
 
 ## 给角色接入法术
 
-1. 在内容浏览器选择 `/Game/ArcaneMissiles/NS_ArcaneMissiles`，使用「资产操作 → 迁移」到目标工程的 Content。目标工程应使用兼容的 UE 版本并启用 Niagara。法术自身只引用同目录下的 9 个模块和 4 个材质。演示关卡、人物、木靶及制作脚本均可省略。
+1. 在内容浏览器选择 `/Game/ArcaneMissiles/Systems/NS_ArcaneMissiles`，使用「资产操作 → 迁移」到目标工程的 Content。目标工程应使用兼容的 UE 版本并启用 Niagara。法术自身只引用该效果目录中的 9 个模块和 4 个材质。演示关卡、人物、木靶及制作脚本均可省略。
 2. 在掌心附近用 Spawn System at Location 生成该系统，关闭 Auto Activate，缩放设为 1。以施法点为原点，局部 +X 朝向目标。用 Inverse Transform Location 把目标胸口的世界位置变换到 Niagara 组件局部空间。
 3. 用 Set Niagara Variable (Vector3) 写入 `User.AimOffset`，按需设置下表浮点参数，再调用 Activate。一次激活播放完整五波。默认演示从世界坐标 (0, 0, 119) 厘米飞往 (1450, 0, 110) 厘米。
 4. 动态目标可在外部刷新局部偏移。当前方案会随之重算整条曲线及在途尾迹。需要独立追踪每枚飞弹时，须由玩法层分别保存发射状态。当前演示使用固定目标，仅包含视觉反馈，没有伤害、碰撞判定、角色骨骼施法动画和音频。

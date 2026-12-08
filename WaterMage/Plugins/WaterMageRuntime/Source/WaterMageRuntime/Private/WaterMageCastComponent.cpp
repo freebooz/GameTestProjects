@@ -9,8 +9,8 @@ UWaterMageCastComponent::UWaterMageCastComponent()
     PrimaryComponentTick.bCanEverTick=true;
     PrimaryComponentTick.bStartWithTickEnabled=false;
     PrimaryComponentTick.TickGroup=TG_PrePhysics;
-    static ConstructorHelpers::FObjectFinderOptional<UNiagaraSystem> Full(TEXT("/Game/WaterMage/NS_WaterMage.NS_WaterMage"));
-    static ConstructorHelpers::FObjectFinderOptional<UNiagaraSystem> Lite(TEXT("/Game/WaterMage/NS_WaterMage_Lite.NS_WaterMage_Lite"));
+    static ConstructorHelpers::FObjectFinderOptional<UNiagaraSystem> Full(TEXT("/Game/WaterMage/Systems/NS_WaterMage.NS_WaterMage"));
+    static ConstructorHelpers::FObjectFinderOptional<UNiagaraSystem> Lite(TEXT("/Game/WaterMage/Systems/NS_WaterMage_Lite.NS_WaterMage_Lite"));
     FullSystem=Full.Get();
     LiteSystem=Lite.Get();
 }
