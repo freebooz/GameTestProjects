@@ -8,9 +8,9 @@
 
 | 外观 | Niagara 系统 | 原片可见帧，帧号从 0 起 |
 | --- | --- | --- |
-| 强辉光，带地面反光和色散 | `/Game/EmeraldShockwave/NS_EmeraldShockwave` | 113–194 |
-| 清晰光丝，突出翻卷的波壁和裂纹 | `/Game/EmeraldShockwave/NS_EmeraldShockwave_Filaments` | 229–310 |
-| 弱辉光，后段以零星余烬为主 | `/Game/EmeraldShockwave/NS_EmeraldShockwave_Afterglow` | 347–428 |
+| 强辉光，带地面反光和色散 | `/Game/EmeraldShockwave/Systems/NS_EmeraldShockwave` | 113–194 |
+| 清晰光丝，突出翻卷的波壁和裂纹 | `/Game/EmeraldShockwave/Systems/NS_EmeraldShockwave_Filaments` | 229–310 |
+| 弱辉光，后段以零星余烬为主 | `/Game/EmeraldShockwave/Systems/NS_EmeraldShockwave_Afterglow` | 347–428 |
 
 三个版本使用作者开放用于作品合成的视觉素材。工程把逐帧图集投到地面、空中波壁和前景火星三层网格上。波壁的褶皱、裂纹的分叉和火星轨迹保留了原镜头的形状。相机绕行时会看到分层投影的深度。[The VFX Wizard 的原视频与素材使用说明](https://www.youtube.com/watch?v=J2k45CeJYsU)
 
@@ -20,7 +20,7 @@
 
 打开 `/Game/EmeraldShockwave/Demo/L_RedFlameShockwave` 并点击「播放」。爆心和最热的细丝有白色高光，周围是明黄色发光带，再经橙红过渡到翻卷的红色焰身。火势衰减时，白色高光先收缩，只剩裂纹和零星火星仍然发亮。演示每 4 秒循环一次。红色火焰实机预览（本地视频 `Preview/RedFlameShockwave.mp4`） · [爆发阶段截图](Preview/RedFlameShockwave.jpg)
 
-独立施放使用 `/Game/EmeraldShockwave/NS_EmeraldShockwave_RedFlame`。选中关卡中的 `RedFlame`，可在 Niagara 组件的「用户参数」里分别调整三层颜色。下表按画面从亮到暗排列，数值为线性 RGBA。
+独立施放使用 `/Game/EmeraldShockwave/Systems/NS_EmeraldShockwave_RedFlame`。选中关卡中的 `RedFlame`，可在 Niagara 组件的「用户参数」里分别调整三层颜色。下表按画面从亮到暗排列，数值为线性 RGBA。
 
 | 画面区域 | Niagara 参数 | 红色火焰默认值 |
 | --- | --- | --- |
